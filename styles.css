@@ -27,11 +27,17 @@ body {
     border: none;
     box-shadow: 0 0 5px gray;
 }
-#button {
+.button {
     width: 170px;
     height: 40px;
     font-size: large;
     background-color: #f8f9fa;
     border: 2px solid #f2f3f3;
     border-radius: 5px;
+}
+#button-div{
+    margin: 0 auto;
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
 }
