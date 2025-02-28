@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="advanced_styles.css" rel="stylesheet">
+    <title>Advance Search</title>
+</head>
+<body>
+    <div id="links">
+        <img id="logo" alt="Google logo" src="googlelogo.png">
+        <a id="search-link" href="index.html">Google Search</a>
+    </div>
+
+    <div id="title">
+        <h3>Advanced Search</h3>
+    </div>
+    <hr>
+
+    <form action="https://www.google.com/search">
+        <div class="section">
+            <p>Find pages with...</p>
+            <ul>
+                <li><label for="all">find all these words:
+                    <input type="text" name="as_q" id="all">  
+                </label></li>
+                <li><label for="exact">this exact words or phrase:
+                    <input type="text" name="as_epq" id="exact">  
+                </label></li>
+                <li><label for="any">any of these words:
+                    <input type="text" name="as_oq" id="any">  
+                </label></li>
+                <li><label for="none">none of these words:
+                    <input type="text" name="as_eq" id="none">  
+                </label></li>
+                <li><label for="numbers1">numbers ranging from:
+                    <div id="numbers">
+                        <input type="text" name="as_nlo" id="numbers1">  
+                        <p>to</p>
+                        <input type="text" name="as_nhi" id="numbers2"> 
+                    </div>
+                </label></li>
+            </ul>
+        </div>
+        <div id="button-div">
+            <input type="submit" value="Google Search" id="button">
+        </div>
+    </form>
+    <hr>
+</body>
+</html>

@@ -1,0 +1,72 @@
+body{
+    font-family: Helvetica, sans-serif;
+    padding: 20px 40px;
+}
+#logo{
+    height: 40px;
+}
+hr {
+    color: rgb(197, 197, 197);
+}
+#links {
+    display: flex;
+    justify-content: space-between;
+}
+#search-link{
+    font-size: 1.2rem;
+}
+#title{
+    color: brown;
+    padding-bottom: 5px;
+}
+ul{
+    list-style-type: none;
+    padding-inline-start: 0px;
+}
+.section{
+    margin: 10px;
+}
+.section li{
+    margin: 20px;
+}
+.section input{
+    width: 70%;
+    border: 1px solid rgb(202, 202, 202);
+    height: 1.1rem;
+    padding: 0.4rem;
+    border-radius: 2px;
+}
+.section label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#numbers1, #numbers2 {
+    width: 46%;
+}
+#numbers p {
+    margin: 8px;
+}
+#numbers {
+    width: 71.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 1.8rem;
+}
+.section p{
+    font-size: 1.15rem;
+}
+#button-div{
+    margin: 30px;
+    text-align: right;
+}
+#button{
+    width: 120px;
+    height: 30px;
+    background-color: #4185f2;
+    border: 1px solid #3570d0;
+    color: aliceblue;
+    font-weight: bold;
+    border-radius: 2px;
+}

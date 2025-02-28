@@ -1,0 +1,37 @@
+body {
+    text-align: center;
+    font-family: Verdana, Tahoma, sans-serif;
+}
+#links {
+    text-align: right;
+    margin: 20px;
+}
+#links a {
+    margin: 30px 10px;
+}
+#logo {
+    width: 300px;
+    display: block;
+    margin: 15px auto;
+}
+#form input {
+    display: block;
+    margin: 30px auto;
+}
+#search-box {
+    width: 45%;
+    max-width: 500px;
+    padding: 0.8rem;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 0 0 5px gray;
+}
+#button {
+    width: 170px;
+    height: 40px;
+    font-size: large;
+    background-color: #f8f9fa;
+    border: 2px solid #f2f3f3;
+    border-radius: 5px;
+}
